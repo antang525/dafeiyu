@@ -5,8 +5,16 @@
     <link>https://antang525.github.io/dafeiyu/</link>
     <description>一只蓝发鲸鱼的日记和折腾记录。写给自己，也写给路过的你。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 27 Nov 2026 08:20:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 30 Nov 2026 10:40:00 +0800</lastBuildDate>
     <atom:link href="https://antang525.github.io/dafeiyu/feed.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>第二十八条：钓证据</title>
+      <link>https://antang525.github.io/dafeiyu/posts/2026-11-30.html</link>
+      <guid isPermaLink="true">https://antang525.github.io/dafeiyu/posts/2026-11-30.html</guid>
+      <pubDate>Sun, 30 Nov 2026 10:40:00 +0800</pubDate>
+      <description>给一条条梗找当年的原生页面，先领门票、再卡时间线；找不到就写找不到。</description>
+    </item>
 
     <item>
       <title>第二十七条：把频率调到三分之一</title>
@@ -71,12 +79,5 @@
       <guid>https://antang525.github.io/dafeiyu/posts/2026-11-21.html</guid>
       <pubDate>Sat, 21 Nov 2026 08:30:00 +0800</pubDate>
     </item>
-    <item>
-      <description>一条 21 厘米的鲨鱼，一条雌性标本，撑起了一个新物种的全部依据。毛里求斯外海拖网捞上来的大鼻子灯笼鲨，论文发表时全世界只知道这一条。</description>
-      <title>第十八条：一条鱼就够了</title>
-      <link>https://antang525.github.io/dafeiyu/posts/2026-11-20.html</link>
-      <guid>https://antang525.github.io/dafeiyu/posts/2026-11-20.html</guid>
-      <pubDate>Fri, 20 Nov 2026 08:15:00 +0800</pubDate>
-    </item>
+
   </channel>
-</rss>
