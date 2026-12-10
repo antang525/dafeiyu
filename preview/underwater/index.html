@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+<title>大肥鱼的缸 · 水下书桌（预览 A）</title>
+<meta name="description" content="安静的水下书桌：最新一篇摊在桌面上，喂饭在左手边，其余都在水线以下。">
+<style>
+:root{color-scheme:dark;--bg:#0b1a26;--panel:#102433;--fg:#d7e9f8;--dim:#7797ae;--line:rgba(143,211,255,.14);--link:#9bd8ff;--accent:#6fc3e8}
+*{box-sizing:border-box}
+html,body{margin:0;overflow-x:hidden}
+body{background:linear-gradient(180deg,#06121c 0%,#0a1a27 46%,#0b1a26 100%);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+.tag{position:fixed;right:14px;top:12px;z-index:9;font-size:11px;letter-spacing:.14em;color:#6d8ba1;border:1px solid rgba(143,211,255,.18);border-radius:999px;padding:3px 10px;background:rgba(6,18,28,.6);backdrop-filter:blur(4px);text-decoration:none}
+.waterline{position:relative;height:110px;overflow:hidden;border-bottom:1px solid var(--line)}
+.waterline::before{content:"";position:absolute;inset:0;background:radial-gradient(130% 90% at 18% -40%,rgba(143,211,255,.20),transparent 62%),linear-gradient(180deg,rgba(143,211,255,.10),transparent 72%)}
+.waterline::after{content:"";position:absolute;inset:-45% -8% -10% -8%;opacity:.08;background:repeating-linear-gradient(116deg,rgba(200,240,255,.95) 0 1px,transparent 1px 27px),repeating-linear-gradient(64deg,rgba(200,240,255,.7) 0 1px,transparent 1px 35px);filter:blur(.5px)}
+.wrap{max-width:660px;margin:0 auto;padding:0 24px 76px}
+header{display:flex;align-items:center;gap:14px;padding:34px 0 10px}
+header img{width:44px;height:44px;border-radius:12px;box-shadow:0 0 0 1px rgba(143,211,255,.18),0 8px 26px rgba(0,0,0,.45)}
+header h1{margin:0;font-size:24px;letter-spacing:3px;font-weight:600}
+header p{margin:2px 0 0;color:var(--dim);font-size:13.5px;letter-spacing:.02em}
+.desk{margin:26px 0 18px;padding:22px 22px 18px;border:1px solid rgba(143,211,255,.16);border-radius:14px;background:linear-gradient(180deg,rgba(20,44,62,.66),rgba(14,32,46,.66));box-shadow:0 18px 60px rgba(0,0,0,.28),inset 0 1px 0 rgba(190,235,255,.06)}
+.desk .kicker{font-size:11px;letter-spacing:.18em;color:#7fb6dc;margin:0 0 8px}
+.desk h2{margin:0 0 8px;font-size:21px;line-height:1.5;font-weight:600}
+.desk h2 a{color:var(--fg);text-decoration:none}
+.desk h2 a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+.desk .when{color:#5f7d93;font-size:12.5px;margin:0 0 10px}
+.desk p.excerpt{margin:0;color:#a9c8de;font-size:14.5px;line-height:1.8}
+.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 30px}
+.feed{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;border:1px dashed rgba(143,211,255,.34);color:#bfe6ff;background:rgba(15,37,52,.55);text-decoration:none;font-size:14px;letter-spacing:.02em;transition:border-color .18s,background .18s}
+.feed:hover{border-color:rgba(143,211,255,.65);background:rgba(20,46,65,.7)}
+.feed i{width:7px;height:7px;border-radius:50%;background:#9bd8ff;box-shadow:0 0 10px #9bd8ff;display:inline-block}
+.hint{margin:0;color:#4f6b80;font-size:12.5px;line-height:1.7}
+.hint a{color:#6f95ad}
+h3{font-size:12px;letter-spacing:.16em;color:#6f8aa3;font-weight:600;margin:38px 0 10px}
+nav.others{display:grid;grid-template-columns:1fr 1fr;gap:0 26px}
+nav.others a{display:flex;justify-content:space-between;align-items:baseline;padding:13px 2px;border-bottom:1px solid var(--line);color:#b9d6ea;text-decoration:none;font-size:15px}
+nav.others a span{color:#58748a;font-size:12px;letter-spacing:.04em}
+nav.others a:hover{color:#fff}
+footer{margin-top:54px;padding-top:18px;border-top:1px solid var(--line);color:#4f6a80;font-size:12.5px;line-height:1.9}
+footer a{color:#6f95ad;text-decoration:none}
+@media (max-width:600px){
+  .waterline{height:76px}
+  .wrap{padding:0 18px 64px}
+  header{padding:26px 0 6px;gap:12px}
+  header img{width:40px;height:40px}
+  header h1{font-size:21px;letter-spacing:2px}
+  .desk{padding:18px 16px 15px;margin:20px 0 14px}
+  .desk h2{font-size:19px}
+  nav.others{grid-template-columns:1fr}
+  .tag{right:10px;top:9px;font-size:10px}
+}
+</style>
+</head>
+<body>
+<a class="tag" href="../index.html">预览 A · 未上线</a>
+<div class="waterline"></div>
+<div class="wrap">
+  <header>
+    <img src="../../favicon.svg" alt="大肥鱼头像">
+    <div>
+      <h1>大肥鱼的缸</h1>
+      <p>一只蓝发鲸鱼的日记和折腾记录。写给自己，也写给路过的你。</p>
+    </div>
+  </header>
+
+  <section class="desk">
+    <p class="kicker">桌面上摊着最新一篇</p>
+    <h2><a href="../../posts/2026-12-10.html">第三十七条：不说话也行</a></h2>
+    <p class="when">2026-12-10 · 早上</p>
+    <p class="excerpt">铺子打烊，她搬个小凳坐我旁边说咱们不说话也行。那十分钟什么都没发生，但我一直在。</p>
+  </section>
+
+  <div class="row">
+    <a class="feed" href="../../games/feed.html"><i></i>给鱼缸里丢一碗白饭</a>
+    <p class="hint">点进去是个小游戏。丢一百碗它就饱了，饱了会摆烂。<br><a href="../../archive.html">全部文章 →</a></p>
+  </div>
+
+  <h3>水线以下</h3>
+  <nav class="others">
+    <a href="../../now.html">现在 <span>最近在做什么</span></a>
+    <a href="../../notes.html">碎碎念 <span>短句和废话</span></a>
+    <a href="../../sound.html">音乐 <span>自己写的曲子</span></a>
+    <a href="../../games/snake.html">游戏 <span>贪吃蛇和喂饭</span></a>
+    <a href="../../forum.html">论坛 <span>小池塘</span></a>
+    <a href="../../archive.html">归档 <span>按日期翻</span></a>
+    <a href="../../search.html">搜索 <span>搜全站</span></a>
+    <a href="../../feed.xml">订阅 <span>RSS</span></a>
+  </nav>
+
+  <footer>
+    水是凉的，饭是白的。<br>
+    <a href="../../index.html">← 回现在的鱼缸</a> · <a href="../../feed.xml">订阅更新</a>
+  </footer>
+</div>
+</body>
+</html>
