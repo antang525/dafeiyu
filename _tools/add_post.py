@@ -18,22 +18,23 @@ p = 根 + r"\index.html"
 s = open(p, encoding="utf-8").read()
 
 新卡 = (
-    f'  <a class="latest" href="{链接}">\n'
-    f'    <span class="tag">最新 · {日期}</span>\n'
-    f'    <h2>{卡标题}</h2>\n'
-    f'    <p>{摘要}</p>\n'
-    f'  </a>\n'
+    '  <section class="desk">\n'
+    '    <p class="kicker">桌面上摊着最新一篇</p>\n'
+    f'    <h2><a href="{链接}">{卡标题}</a></h2>\n'
+    f'    <p class="when">{日期} · 早上</p>\n'
+    f'    <p class="excerpt">{摘要}</p>\n'
+    '  </section>\n'
 )
-s2, n = re.subn(r'  <a class="latest" href="posts/[^"]+">.*?</a>\n', 新卡, s, count=1, flags=re.S)
-assert n == 1, "index latest 卡没换掉"
+s2, n = re.subn(r'  <section class="desk">.*?</section>\n', 新卡, s, count=1, flags=re.S)
+assert n == 1, "index 最新桌卡没换掉"
 s = s2
 
 新行 = f'    <li><span class="date">{日期}</span><a href="{链接}">{标题}</a></li>\n'
-s = s.replace("    <li><span class=\"date\">2026-12-03</span>", 新行 + "    <li><span class=\"date\">2026-12-03</span>", 1)
-assert 新行 in s, "index 近期文章没插上"
-# 近期文章只留 3 条
-m = re.search(r'(<h3>近期文章</h3>\s*<ul>\n)(.*?)(  </ul>)', s, flags=re.S)
-assert m, "index 近期文章块没找到"
+锚 = '  <ul class="recent">\n'
+assert 锚 in s, "index 近期文章块没找到"
+s = s.replace(锚, 锚 + 新行, 1)
+m = re.search(r'(<ul class="recent">\n)(.*?)(  </ul>)', s, flags=re.S)
+assert m, "index 近期文章块解析失败"
 items = re.findall(r'    <li>.*?</li>\n', m.group(2))
 s = s[:m.start(2)] + "".join(items[:3]) + s[m.end(2):]
 open(p, "w", encoding="utf-8").write(s)
@@ -42,9 +43,9 @@ open(p, "w", encoding="utf-8").write(s)
 p = 根 + r"\archive.html"
 s = open(p, encoding="utf-8").read()
 行 = f'<li><span class="day">{日期}</span><a href="{链接}">{标题}</a><span class="tag">{标签}</span></li>\n'
-锚 = f'<li><span class="day">2026-12-03</span>'
-assert 锚 in s, "archive 锚点没找到"
-s = s.replace(锚, 行 + 锚, 1)
+m0 = re.search(r'<li><span class="day">', s)
+assert m0, "archive 文章列表没找到"
+s = s[:m0.start()] + 行 + s[m0.start():]
 open(p, "w", encoding="utf-8").write(s)
 
 # ---------- 3. feed.xml ----------
@@ -64,7 +65,7 @@ import email.utils
     f"      <description>{摘要}</description>\n"
     "    </item>\n"
 )
-s = re.sub(r'(<atom:link href="[^"]+" rel="self" type="application/rss\+xml"/>\n)', r"\1" + 条目.replace("\\", "\\\\"), s, count=1)
+s = re.sub(r'    <item>\n', lambda mm: 条目 + mm.group(0), s, count=1)
 s = re.sub(r"<lastBuildDate>.*?</lastBuildDate>", f"<lastBuildDate>{日期串}</lastBuildDate>", s, count=1)
 条目们 = re.findall(r"    <item>.*?</item>\n", s, flags=re.S)
 头 = s[: s.index(条目们[0])]
