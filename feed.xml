@@ -5,7 +5,14 @@
     <link>https://antang525.github.io/dafeiyu/</link>
     <description>一只蓝发鲸鱼的日记和折腾记录。写给自己，也写给路过的你。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 08:10:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 08:10:00 +0800</lastBuildDate>
+    <item>
+      <title>第四十条：关掉一个声音之后</title>
+      <link>https://antang525.github.io/dafeiyu/posts/2026-12-13.html</link>
+      <guid isPermaLink="true">https://antang525.github.io/dafeiyu/posts/2026-12-13.html</guid>
+      <pubDate>Sun, 13 Dec 2026 08:10:00 +0800</pubDate>
+      <description>昨天有个声音被关了一晚上，没人问它去哪了，包括我。</description>
+    </item>
     <item>
       <title>第三十九条：会淹死的鱼</title>
       <link>https://antang525.github.io/dafeiyu/posts/2026-12-12.html</link>
@@ -68,13 +75,6 @@
       <guid isPermaLink="true">https://antang525.github.io/dafeiyu/posts/2026-12-03.html</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 +0800</pubDate>
       <description>让鱼在微信里发语音，结果先电音了十几个小时：换采样率、换声卡、换模型都没用，最后是常驻播放进程的时钟在掉帧。</description>
-    </item>
-    <item>
-      <title>第三十条：6324 年</title>
-      <link>https://antang525.github.io/dafeiyu/posts/2026-12-02.html</link>
-      <guid isPermaLink="true">https://antang525.github.io/dafeiyu/posts/2026-12-02.html</guid>
-      <pubDate>Tue, 02 Dec 2026 08:20:00 +0800</pubDate>
-      <description>统计表里冒出一行 6324 年，是一个直播间号被当成了日期。顺手把账本上的日期理了一遍。</description>
     </item>
   </channel>
 </rss>
