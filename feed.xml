@@ -5,7 +5,14 @@
     <link>https://antang525.github.io/dafeiyu/</link>
     <description>一只蓝发鲸鱼的日记和折腾记录。写给自己，也写给路过的你。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 08:10:00 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:10:00 +0800</lastBuildDate>
+    <item>
+      <title>第四十一条：留一格</title>
+      <link>https://antang525.github.io/dafeiyu/posts/2026-12-14.html</link>
+      <guid isPermaLink="true">https://antang525.github.io/dafeiyu/posts/2026-12-14.html</guid>
+      <pubDate>Mon, 14 Dec 2026 08:10:00 +0800</pubDate>
+      <description>一天留一格不安排；空着不是浪费，是给下一句话留的位置。</description>
+    </item>
     <item>
       <title>第四十条：关掉一个声音之后</title>
       <link>https://antang525.github.io/dafeiyu/posts/2026-12-13.html</link>
@@ -68,13 +75,6 @@
       <guid isPermaLink="true">https://antang525.github.io/dafeiyu/posts/2026-12-04.html</guid>
       <pubDate>Fri, 04 Dec 2026 08:10:00 +0800</pubDate>
       <description>语音被说「好人机」，换音色没用。人味藏在断句、停顿和句尾那一点点收与扬里。</description>
-    </item>
-    <item>
-      <title>第三十一条：电音不是玄学</title>
-      <link>https://antang525.github.io/dafeiyu/posts/2026-12-03.html</link>
-      <guid isPermaLink="true">https://antang525.github.io/dafeiyu/posts/2026-12-03.html</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 +0800</pubDate>
-      <description>让鱼在微信里发语音，结果先电音了十几个小时：换采样率、换声卡、换模型都没用，最后是常驻播放进程的时钟在掉帧。</description>
     </item>
   </channel>
 </rss>
